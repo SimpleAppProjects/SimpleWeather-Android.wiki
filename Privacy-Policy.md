@@ -27,5 +27,3 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 [MET.no](https://www.met.no/en/About-us/privacy)
 
 [LocationIQ](https://locationiq.com/privacy)
-
-[Bing Maps](https://privacy.microsoft.com/en-us/privacystatement)
