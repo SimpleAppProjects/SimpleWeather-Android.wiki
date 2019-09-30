@@ -22,8 +22,11 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 
 [WeatherUnderground](http://www.wunderground.com/members/tos.asp#privacy)
 
-[OpenWeatherMap](https://openweathermap.org/privacy-policy)
-
 [MET.no](https://www.met.no/en/About-us/privacy)
 
+[OpenWeatherMap](https://openweathermap.org/privacy-policy)
+
 [LocationIQ](https://locationiq.com/privacy)
+
+[National Weather Service (NOAA)](https://www.weather.gov/privacy)
+
