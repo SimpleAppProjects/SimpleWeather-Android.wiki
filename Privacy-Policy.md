@@ -20,8 +20,6 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 
 [Yahoo Weather](https://policies.yahoo.com/us/en/yahoo/privacy/index.htm)
 
-[WeatherUnderground](http://www.wunderground.com/members/tos.asp#privacy)
-
 [MET.no](https://www.met.no/en/About-us/privacy)
 
 [OpenWeatherMap](https://openweathermap.org/privacy-policy)
