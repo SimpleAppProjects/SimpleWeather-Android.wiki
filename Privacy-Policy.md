@@ -14,11 +14,12 @@ Allows connection to the internet. This permission is used to connect to the int
 ### Location
 Allows access to approximate (network-based) or precise (GPS) location. This permission is used, only when allowed, to query weather data for your location. Your location is only queried through the selected weather providers API to retrieve weather data for your selected location. The privacy policy for all weather providers can be found below.
 
+### Background Location
+Allows access to location at any time, even while the app is not in use. This permission is only used to update notifications and widgets in the background with the weather for your current location while the app is not in use.
+
 # Weather Provider Privacy Policies
 
-[HERE](https://legal.here.com/privacy/policy)
-
-[Yahoo Weather](https://policies.yahoo.com/us/en/yahoo/privacy/index.htm)
+[HERE Weather](https://legal.here.com/privacy/policy)
 
 [MET.no](https://www.met.no/en/About-us/privacy)
 
@@ -27,4 +28,8 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 [LocationIQ](https://locationiq.com/privacy)
 
 [National Weather Service (NOAA)](https://www.weather.gov/privacy)
+
+[WeatherUnlocked](http://www.weatherunlocked.com/privacy-policy)
+
+[WeatherAPI.com](https://www.weatherapi.com/privacy.aspx)
 
