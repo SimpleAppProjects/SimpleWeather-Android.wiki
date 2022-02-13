@@ -33,3 +33,5 @@ Allows access to location at any time, even while the app is not in use. This pe
 
 [WeatherAPI.com](https://www.weatherapi.com/privacy.aspx)
 
+[Tomorrow.io](https://www.tomorrow.io/legal/product-privacy-policy/)
+
