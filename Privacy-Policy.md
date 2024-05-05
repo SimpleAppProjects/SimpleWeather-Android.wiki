@@ -35,3 +35,4 @@ Allows access to location at any time, even while the app is not in use. This pe
 
 [Tomorrow.io](https://www.tomorrow.io/legal/product-privacy-policy/)
 
+[Google](https://policies.google.com/privacy)
